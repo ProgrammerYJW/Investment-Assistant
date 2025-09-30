@@ -1,0 +1,66 @@
+/* 响应式样式 */
+
+@media (max-width: 900px) {
+    .chat-container {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #e0e0e0;
+        max-height: 300px;
+    }
+    
+    .message {
+        max-width: 90%;
+    }
+    
+    .back-btn {
+        position: relative;
+        left: 0;
+        top: 0;
+        transform: none;
+        margin-bottom: 15px;
+        align-self: flex-start;
+    }
+    
+    .comparison-table {
+        display: block;
+        overflow-x: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .page-header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .page-header p {
+        font-size: 1rem;
+    }
+    
+    .input-area {
+        flex-direction: column;
+    }
+    
+    .input-area button {
+        width: 100%;
+        padding: 15px;
+        justify-content: center;
+    }
+    
+    .option-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    .overview-header h1 {
+        font-size: 2rem;
+    }
+    
+    .overview-header p {
+        font-size: 1.1rem;
+    }
+}

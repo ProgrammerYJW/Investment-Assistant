@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能投资顾问</title>
+    
+    <!-- 外部依赖 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    
+    <!-- 样式文件 -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+    <!-- 总页面 -->
+    <div id="overview-page">
+        <div class="overview-container">
+            <div class="overview-header">
+                <h1><i class="fas fa-robot"></i> 我是您的智能投资顾问</h1>
+                <p>请问您的需求是什么？</p>
+            </div>
+            
+            <div class="overview-options">
+                <div class="option-card" data-page="financial-page">
+                    <div class="option-icon">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                    </div>
+                    <div class="option-content">
+                        <h2>财务报表分析</h2>
+                        <p>深度分析公司财务报表，评估公司当下财务状况</p>
+                    </div>
+                </div>
+                
+                <div class="option-card" data-page="single-fund-page">
+                    <div class="option-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <div class="option-content">
+                        <h2>单支基金产品分析</h2>
+                        <p>快速分析单支基金产品</p>
+                    </div>
+                </div>
+                
+                <div class="option-card" data-page="multi-fund-page">
+                    <div class="option-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <div class="option-content">
+                        <h2>多支基金产品分析及对比</h2>
+                        <p>快速分析并比较多支基金产品，帮助您做出最佳选择</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="overview-footer">
+                <p>智能投资顾问 &copy; 2025 | 不构成投资建议！投资有风险，入市需谨慎！</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 财务报表分析页面 -->
+    <div class="page" id="financial-page">
+        <div class="page-container">
+            <div class="page-header">
+                <button class="back-btn" data-target="overview-page">
+                    <i class="fas fa-arrow-left"></i> 返回
+                </button>
+                <h1><i class="fas fa-chart-line"></i> 财报分析智能体</h1>
+                <p>输入公司名称和财报名称（年报、中报或季报），我将为您提供专业的深度财报分析</p>
+            </div>
+            
+            <div class="chat-container">
+                <div class="sidebar">
+                    <h3><i class="fas fa-star"></i> 核心功能</h3>
+                    <ul class="features">
+                        <li><i class="fas fa-file-invoice-dollar"></i> 深度财报分析</li>
+                        <li><i class="fas fa-balance-scale"></i> 盈利能力评估</li>
+                        <li><i class="fas fa-chart-bar"></i> 运营能力分析</li>
+                        <li><i class="fas fa-money-bill-wave"></i> 现金流分析</li>
+                        <li><i class="fas fa-cogs"></i> 资产质量分析</li>
+                        <li><i class="fas fa-chart-line"></i> 未来趋势预测</li>
+                    </ul>
+                    
+                    <div class="examples">
+                        <h4><i class="fas fa-lightbulb"></i> 示例问题</h4>
+                        <ul>
+                            <li>分析中国海洋石油的2024年年报</li>
+                            <li>分析伊利的2025年中报</li>
+                            <li>格力电器的2025年中报表现如何？</li>
+                            <li>苹果公司的现金流状况如何？</li>
+                            <li>提供亚马逊的资产质量报告</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="chat-area">
+                    <div class="messages" id="financial-messages">
+                        <div class="message bot-message">
+                            <div class="report-section">
+                                <h3><i class="fas fa-robot"></i> 财务分析助理</h3>
+                                <div class="report-content">
+                                    <p>您好！我是您的智能财报分析助理，可以为您提供专业且有深度的财报分析</p>
+                                    <p>请告诉我您想分析的公司或财务问题，例如：</p>
+                                    <p>"分析中国海洋石油的2024年年报"</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="input-area">
+                        <input type="text" id="financial-input" placeholder="输入公司名称和财报名称（年报、中报或季报）" autocomplete="off">
+                        <button id="financial-send">
+                            <i class="fas fa-paper-plane"></i> 发送
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="page-footer">
+                <p>智能投资顾问 &copy; 2025 | 不构成投资建议！投资有风险，入市需谨慎！</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 单支基金产品分析页面 -->
+    <div class="page" id="single-fund-page">
+        <div class="page-container">
+            <div class="page-header">
+                <button class="back-btn" data-target="overview-page">
+                    <i class="fas fa-arrow-left"></i> 返回
+                </button>
+                <h1><i class="fas fa-chart-pie"></i> 单支基金产品分析</h1>
+                <p>输入基金名称或代码，我将为您提供详细的基金分析和评估</p>
+            </div>
+            
+            <div class="chat-container">
+                <div class="sidebar">
+                    <h3><i class="fas fa-star"></i> 核心功能</h3>
+                    <ul class="features">
+                        <li><i class="fas fa-chart-line"></i> 基金业绩分析</li>
+                        <li><i class="fas fa-exclamation-triangle"></i> 风险评估</li>
+                        <li><i class="fas fa-sitemap"></i> 持仓分析</li>
+                        <li><i class="fas fa-user-tie"></i> 基金经理分析</li>
+                        <li><i class="fas fa-money-bill-wave"></i> 持有成本分析</li>
+                        <li><i class="fas fa-bullseye"></i> 投资策略分析</li>
+                    </ul>
+                    
+                    <div class="examples">
+                        <h4><i class="fas fa-lightbulb"></i> 示例问题</h4>
+                        <ul>
+                            <li>分析易方达蓝筹精选混合基金</li>
+                            <li>华夏大盘精选基金的表现如何？</li>
+                            <li>招商中证白酒指数基金的风险评估</li>
+                            <li>富国天惠成长混合基金的持仓分析</li>
+                            <li>嘉实新兴产业股票基金的投资策略</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="chat-area">
+                    <div class="messages" id="single-fund-messages">
+                        <div class="message bot-message">
+                            <div class="report-section">
+                                <h3><i class="fas fa-robot"></i> 基金分析助理</h3>
+                                <div class="report-content">
+                                    <p>您好！我是您的智能基金分析助理，可以为您提供专业的基金分析和评估</p>
+                                    <p>请告诉我您想分析的基金名称或代码，例如：</p>
+                                    <p>"分析易方达蓝筹精选混合基金"</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="input-area">
+                        <input type="text" id="single-fund-input" placeholder="输入基金名称或代码" autocomplete="off">
+                        <button id="single-fund-send">
+                            <i class="fas fa-paper-plane"></i> 发送
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="page-footer">
+                <p>智能投资顾问 &copy; 2025 | 不构成投资建议！投资有风险，入市需谨慎！</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 多支基金产品分析及对比页面 -->
+    <div class="page" id="multi-fund-page">
+        <div class="page-container">
+            <div class="page-header">
+                <button class="back-btn" data-target="overview-page">
+                    <i class="fas fa-arrow-left"></i> 返回
+                </button>
+                <h1><i class="fas fa-balance-scale"></i> 多支基金产品分析及对比</h1>
+                <p>输入多支基金产品的名称，我将为您提供详细的分析报告和投资建议</p>
+            </div>
+            
+            <div class="chat-container">
+                <div class="sidebar">
+                    <h3><i class="fas fa-star"></i> 核心功能</h3>
+                    <ul class="features">
+                        <li><i class="fas fa-chart-bar"></i> 业绩对比分析</li>
+                        <li><i class="fas fa-sliders-h"></i> 风险收益比较</li>
+                        <li><i class="fas fa-project-diagram"></i> 持仓结构对比</li>
+                        <li><i class="fas fa-users"></i> 基金经理对比</li>
+                        <li><i class="fas fa-percentage"></i> 持有成本分析</li>
+                        <li><i class="fas fa-trophy"></i> 综合评级与建议</li>
+                    </ul>
+                    
+                    <div class="examples">
+                        <h4><i class="fas fa-lightbulb"></i> 示例问题</h4>
+                        <ul>
+                            <li>对比易方达蓝筹精选和华夏大盘精选</li>
+                            <li>分析招商中证白酒、易方达消费和景顺长城鼎益</li>
+                            <li>比较富国天惠、兴全合润和嘉实新兴产业</li>
+                            <li>哪只科技主题基金更适合长期投资？</li>
+                            <li>对比几只债券基金的风险收益特征</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="chat-area">
+                    <div class="messages" id="multi-fund-messages">
+                        <div class="message bot-message">
+                            <div class="report-section">
+                                <h3><i class="fas fa-robot"></i> 基金对比助理</h3>
+                                <div class="report-content">
+                                    <p>您好！我是您的智能基金对比助理，可以快速为您提供多支基金的详细分析及对比</p>
+                                    <p>请告诉我您想分析的基金产品名称，例如：</p>
+                                    <p>"分析易方达蓝筹精选和华夏大盘精选"</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="input-area">
+                        <input type="text" id="multi-fund-input" placeholder="输入多支基金产品的名称，用逗号分隔" autocomplete="off">
+                        <button id="multi-fund-send">
+                            <i class="fas fa-paper-plane"></i> 发送
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="page-footer">
+                <p>智能投资顾问 &copy; 2025 | 不构成投资建议！投资有风险，入市需谨慎！</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript文件 -->
+    <script src="assets/config/config.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/api.js"></script>
+    <script src="assets/js/pdf.js"></script>
+    <script src="assets/js/chat.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+/* 基础样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0d47a1, #1565c0, #1976d2);
+    color: #2c3e50;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+
+/* 总页面样式 */
+#overview-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.overview-container {
+    width: 100%;
+    max-width: 1200px;
+    background: rgba(255, 255, 255, 0.97);
+    border-radius: 16px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: 80vh;
+}
+
+.overview-header {
+    background: #0d47a1;
+    color: white;
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.overview-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    font-weight: 600;
+}
+
+.overview-header p {
+    font-size: 1.3rem;
+    opacity: 0.9;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.overview-options {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    gap: 30px;
+}
+
+.overview-footer {
+    text-align: center;
+    padding: 18px;
+    background: #f8f9fa;
+    color: #6c757d;
+    font-size: 0.9rem;
+    border-top: 1px solid #e0e0e0;
+}
+
+/* 分支页面全屏样式 */
+.page {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #0d47a1, #1565c0, #1976d2);
+    display: none;
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.active-page {
+    display: flex;
+    flex-direction: column;
+}
+
+.page-container {
+    width: 100%;
+    max-width: 1200px;
+    background: rgba(255, 255, 255, 0.97);
+    border-radius: 16px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 95vh;
+    margin: 20px auto;
+}
+
+.page-header {
+    background: #0d47a1;
+    color: white;
+    padding: 20px 30px;
+    text-align: center;
+    position: relative;
+}
+
+.page-header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    font-weight: 600;
+}
+
+.page-header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.page-footer {
+    text-align: center;
+    padding: 18px;
+    background: #f8f9fa;
+    color: #6c757d;
+    font-size: 0.9rem;
+    border-top: 1px solid #e0e0e0;
+}
